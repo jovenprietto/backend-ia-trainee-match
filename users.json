@@ -1,0 +1,47 @@
+[
+    {
+        "nombre": "Luis Alfonso",
+        "email": "luis@example.com",
+        "skills": {
+            "dev_skill": 60,
+            "db_skill": 40,
+            "infra_skill": 75
+        }
+    },
+    {
+        "nombre": "Sarabia Marquez",
+        "email": "sarabio@example.com",
+        "skills": {
+            "dev_skill": 78,
+            "db_skill": 40,
+            "infra_skill": 95
+        }
+    },
+    {
+        "nombre": "Ivan Valadez",
+        "email": "ivano@example.com",
+        "skills": {
+            "dev_skill": 68,
+            "db_skill": 70,
+            "infra_skill": 35
+        }
+    },
+    {
+        "nombre": "Samael Martinez",
+        "email": "sama@example.com",
+        "skills": {
+            "dev_skill": 73,
+            "db_skill": 36,
+            "infra_skill": 54
+        }
+    },
+    {
+        "nombre": "Alberto G",
+        "email": "gama@example.com",
+        "skills": {
+            "dev_skill": 65,
+            "db_skill": 78,
+            "infra_skill": 68
+        }
+    }
+]

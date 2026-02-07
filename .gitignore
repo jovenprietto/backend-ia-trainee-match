@@ -1,0 +1,9 @@
+# Entornos virtuales
+venv/
+env/
+ENV/
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+*$py.class
